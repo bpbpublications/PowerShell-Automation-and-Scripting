@@ -1,0 +1,3 @@
+GivenName;Surname;SamAccountName;OU
+Michael;Seidl;mseidl;OU=Automation,OU=TESTUSER,DC=demo,DC=local
+ahmed;Uzejnovic;auzejnovic;OU=Automation,OU=TESTUSER,DC=demo,DC=local

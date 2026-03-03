@@ -1,0 +1,10 @@
+	[DSCLocalConfigurationManager()]
+	Configuration SetLCM {
+	    Node "localhost" {
+	        Settings {
+	            RefreshMode = 'Push'
+	            AllowModuleOverwrite = $true
+	            ConfigurationMode = 'ApplyAndAutoCorrect'
+	        }
+	    }
+	}
